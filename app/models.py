@@ -41,5 +41,4 @@ def create_user(prenom, nom, email, password):
 
 
 def verify_password(user, password):
-    """Vérifie le mot de passe tapé avec le hash en base"""
     return check_password_hash(user["password"], password)
